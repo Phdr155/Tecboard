@@ -23,7 +23,7 @@ header img{
     margin: 40px 30px;
 }
 h1 span {
-    color: blueviolet;
+    color: rgb(86, 30, 138);
 }
 
 h1 {
@@ -54,7 +54,7 @@ a {
     padding: 20px;
 
     border-radius: 36px;
-    background: blueviolet;
+    background: rgb(86, 30, 138);
 }
 footer p {
     position: fixed;
